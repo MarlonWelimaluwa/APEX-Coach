@@ -1,4 +1,4 @@
-# APEX Coach — Personal Gym Coaching Landing Page
+# Concept Demo: APEX Coach — Personal Gym Coaching Landing Page
 
 A clean, fully responsive personal gym coaching landing page built with pure HTML, CSS, and JavaScript. Designed to convert visitors into clients with a bold dark aesthetic, smooth animations, and a fully functional contact form.
 
